@@ -17,6 +17,20 @@
 #
 # Order within a year is preserved as written.
 
+- id: being-m07
+  short: Being-M0.7
+  title: "Being-M0.7: A Latent World-Action Model for Humanoid Robots"
+  url: https://arxiv.org/abs/2610.11283
+  venue: arXiv 2026
+  year: 2026
+  authors: BeingBeyond Team
+  summary: Latent world-action modeling that transfers human video-motion priors to humanoid loco-manipulation.
+  links:
+    - { type: blog, url: "https://research.beingbeyond.com/being-m07" }
+  topics: [embodied, motion]
+  selected: true
+  image: being-m07
+
 - id: being-h08
   short: Being-H0.8
   title: "Being-H0.8: A Latent Tactile World-Action Model at Scale"

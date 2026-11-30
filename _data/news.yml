@@ -4,6 +4,8 @@
 
 - date: "2026.10"
   text: We introduce [TactoHand](https://arxiv.org/abs/2610.39585), which predicts dense hand-surface contact, proximity, and 3D force fields from video.
+- date: "2026.10"
+  text: We introduce [Being-M0.7](https://arxiv.org/abs/2610.11283), a latent world-action model that transfers human video-motion priors to humanoid loco-manipulation.
 - date: "2026.09"
   text: Being-H0.7 is accepted to NeurIPS 2026.
 - date: "2026.09"

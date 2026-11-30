@@ -20,13 +20,13 @@
   previous: [being-h0]
 
 - name: Being-M
-  subtitle: Large Motion Models
-  url: https://beingbeyond.github.io/Being-M0/
-  summary: Large motion generation models for controllable vision-language-motion generation.
-  image: being-m05
-  image_alt: Overview of the Being-M0.5 vision-language-motion model
-  current: being-m05
-  previous: [being-m0]
+  subtitle: Motion & Humanoid World-Action Models
+  url: https://research.beingbeyond.com/being-m07
+  summary: From controllable human motion generation to latent world-action modeling for humanoid control.
+  image: being-m07
+  image_alt: Architecture of Being-M0.7 for human video-motion pretraining and humanoid action learning
+  current: being-m07
+  previous: [being-m05, being-m0]
 
 - name: Being-VL
   subtitle: Unified Multimodal Models

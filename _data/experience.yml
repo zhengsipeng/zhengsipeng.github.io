@@ -1,7 +1,7 @@
 # Work experience, education, and academic service.
 
 work:
-  - { dates: "2025.05 – Present", role: Research Scientist, org: BeingBeyond, place: "Beijing, China" }
+  - { dates: "2025.05 – Present", role: Co-founder, org: BeingBeyond, place: "Beijing, China" }
   - { dates: "2023.07 – 2025.05", role: Researcher, org: Beijing Academy of Artificial Intelligence (BAAI), place: "Beijing, China" }
   - { dates: "2022.04 – 2022.10", role: Research Intern, org: Microsoft Research Asia, place: "Beijing, China" }
   - { dates: "2021.11 – 2022.04", role: Research Intern, org: Beijing Academy of Artificial Intelligence (BAAI), place: "Beijing, China" }

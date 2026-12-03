@@ -3,7 +3,7 @@
 title: "Sipeng Zheng"
 title_zh: "郑思鹏"
 description: >-
-  Sipeng Zheng is a Partner at BeingBeyond working on embodied foundation models,
+  Sipeng Zheng is a Co-founder at BeingBeyond working on embodied foundation models,
   vision-language-action models, learning from egocentric human videos, and humanoid robotics.
 url: "https://zhengsipeng.github.io"
 baseurl: ""
@@ -21,7 +21,7 @@ news_visible: 8
 author:
   name: "Sipeng Zheng"
   name_zh: "郑思鹏"
-  role: "Partner"
+  role: "Co-founder"
   affiliation: "BeingBeyond"
   affiliation_url: "https://www.beingbeyond.com"
   location: "Beijing, China"

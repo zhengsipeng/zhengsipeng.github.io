@@ -17,6 +17,26 @@
 #
 # Order within a year is preserved as written.
 
+- id: sketch
+  title: 3D Manipulation Sketches Make Robot Data Generation Controllable
+  url: https://arxiv.org/abs/2612.01057
+  venue: arXiv 2026
+  year: 2026
+  authors: Yangtao Chen*, Chuan Mao*, Zijun Pan, Hongyu Duan, Ziheng Xi, Sipeng Zheng, Haiweng Xu, Chaoyi Xu, Yanwei Fu, Yong-Lu Li, Zongqing Lu
+  links:
+    - { type: page, url: "https://beingbeyond.com/research/sketch/" }
+  topics: [embodied]
+
+- id: s3al
+  title: "S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning"
+  url: https://arxiv.org/abs/2611.38666
+  venue: arXiv 2026
+  year: 2026
+  authors: Weibo Li, Yuchen Deng, Sipeng Zheng, Ziheng Xi, Wanpeng Zhang, Zongqing Lu
+  links:
+    - { type: page, url: "https://beingbeyond.com/research/s3al/" }
+  topics: [embodied, video]
+
 - id: being-m07
   short: Being-M0.7
   title: "Being-M0.7: A Latent World-Action Model for Humanoid Robots"
